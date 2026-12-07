@@ -16,5 +16,9 @@
       "label": "Streamlit app",
       "onAutoForward": "openPreview"
     }
-  }
+  },
+  "mounts": [
+  "source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh-host,type=bind,readonly"
+],
+"postStartCommand": "cp -a /home/vscode/.ssh-host/. /home/vscode/.ssh/ && chmod 700 /home/vscode/.ssh && chmod 600 /home/vscode/.ssh/id_*"
 }
