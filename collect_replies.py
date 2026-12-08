@@ -77,7 +77,7 @@ if SYSTEM_PROMPT.strip() == STARTER_PROMPT:
         sys.exit(0)
 
 load_dotenv()
-key = os.environ.get("OPENROUTER_API_KEY")
+key = os.environ.get("LLM_API_KEY")
 BASE_URL = os.environ.get("LLM_BASE_URL", "https://openrouter.ai/api/v1")
 MODEL = os.environ.get("LLM_MODEL", "google/gemma-4-31b-it")
 if not (key and BASE_URL and MODEL):

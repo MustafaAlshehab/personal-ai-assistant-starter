@@ -16,7 +16,7 @@ MODEL = "google/gemma-4-26b-a4b-it:floor"
 load_dotenv()
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 # The conversation is a list of messages. The system message sets the

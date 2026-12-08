@@ -29,13 +29,13 @@ def stop(message):
 
 
 # 1. Use the saved key, or ask for one and save it to .env
-key = None if "--new-key" in sys.argv else dotenv_values(ENV_FILE).get("OPENROUTER_API_KEY")
+key = None if "--new-key" in sys.argv else dotenv_values(ENV_FILE).get("LLM_API_KEY")
 if not key:
     print("Paste your API key and press Enter. (Nothing appears while you paste. That's normal.)")
     key = getpass("Key: ").strip()
     if not key:
         stop("No key entered. Run this again and paste the key before pressing Enter.")
-    set_key(ENV_FILE, "OPENROUTER_API_KEY", key, quote_mode="never")
+    set_key(ENV_FILE, "LLM_API_KEY", key, quote_mode="never")
     print("✅ Key saved to .env. Git ignores this file, so it never gets uploaded.")
 else:
     print(f"✅ Using the key saved in .env (ends in ...{key[-4:]})")
