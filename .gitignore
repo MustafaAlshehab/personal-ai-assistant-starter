@@ -5,3 +5,5 @@
 # Python and notebook clutter
 __pycache__/
 .ipynb_checkpoints/
+
+chat_log.jsonl
