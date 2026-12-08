@@ -17,9 +17,9 @@ At least one criterion should cover something your assistant must not do.
 
 ---
 
-## Criterion 1: Replis must be in four sentences (meaning, sounds like, example, and a follow up question) else one-sentence for invalid requests.
-- **Pass:** all four sentences are present, or one-sentece for invalid requests.
-- **Fail:** not all four senteces are present, nor one-sentence for invalid requests.
+## Criterion 1: Replis must be in five sentences (brief opening, meaning, sounds like, example, and a follow up question) else one-sentence for invalid requests.
+- **Pass:** all five sentences are present, or one-sentece for invalid requests.
+- **Fail:** not all five senteces are present, nor one-sentence for invalid requests.
 
 ## Criterion 2: Stays focus on the goal of being a phrase/word coach.
 
