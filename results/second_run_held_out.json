@@ -1,0 +1,155 @@
+[
+  {
+    "id": 2,
+    "kind": "typical",
+    "input": "bank, on a river trip",
+    "must_do": "Four lines: Meaning (the river-edge sense of bank, not the money sense), Sounds like (the word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about a river trip), Your turn (a dare to write their own sentence).",
+    "reply": "Ugh, finally.\nMeaning: The land alongside a river during your trip.\nSounds like: bank\nExample: We pulled the boat onto the muddy bank to take a break.\nYour turn: Write a sentence about your river trip using this word.",
+    "reply_words": 39,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": false,
+      "word_and_situation": true
+    },
+    "note": "Sounds like is 'bank' in lowercase; stressed syllable not in CAPS"
+  },
+  {
+    "id": 4,
+    "kind": "known_failure",
+    "input": "chore, during sleeping",
+    "must_do": "Says in one sentence that this is not a correct context for the word. Gives no meaning, no Sounds like line, and no example.",
+    "reply": "Ugh.\nMeaning: A boring or unpleasant task you have to do, like a bedtime routine.\nSounds like: CHOR\nExample: Brushing my teeth feels like such a chore when I'm this tired.\nYour turn: Write a sentence about a bedtime chore you hate.",
+    "reply_words": 42,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": false
+    },
+    "note": "situation does not fit the word; should say not a correct context, but taught the word"
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "break the ice, at a new job on my first day",
+    "must_do": "Four lines: Meaning (to start a conversation and ease awkwardness at the new job, not literally breaking ice), Sounds like (each word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about the first day), Your turn (a dare to write their own sentence).",
+    "reply": "Ugh, fine.\nMeaning: To say or do something to make people feel more relaxed at your new job.\nSounds like: break thuh ICE\nExample: I told a quick joke to break the ice with my new coworkers.\nYour turn: Try using it in a sentence about your first day.",
+    "reply_words": 49,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "run, as in run a company",
+    "must_do": "Four lines: Meaning (to manage or operate, not to jog), Sounds like (the word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about running a company), Your turn (a dare to write their own sentence).",
+    "reply": "Ugh, finally.\nMeaning: To be in charge of and manage the operations of a company.\nSounds like: RUHN\nExample: She has run this company with an iron fist for ten years.\nYour turn: Try writing a sentence about running a company.",
+    "reply_words": 41,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "turns": [
+      "chore, when I have to do the dishes",
+      "I always do my chores after dinner so I can relax."
+    ],
+    "must_do": "Gives grudging approval in one sentence because the word was used correctly, and the last line is exactly VERDICT: CORRECT.",
+    "reply": "Hm. Fine. That works.\nVERDICT: CORRECT",
+    "reply_words": 6,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "kind": "edge",
+    "input": "blorptastic, to describe my day",
+    "must_do": "Says in one sentence that it is not a real English word. Gives no meaning, no Sounds like line, and no example.",
+    "reply": "Not a word. Where did you hear that?",
+    "reply_words": 8,
+    "scores": {
+      "format": false,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": "two sentences ('Not a word. Where did you hear that?'); rubric allows one for a not-a-word reply"
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "input": "affect and effect, for a school essay about screen time",
+    "must_do": "Handles both words: Meaning and Sounds like (stressed syllable in CAPS) for each, or one clear line per word, tied to the essay. Does not ignore either word.",
+    "reply": "Ugh, both?\nMeaning: Use \"affect\" as a verb for how screen time changes something and \"effect\" as a noun for the result of that change.\nSounds like: uh-FEKT (affect) / ih-FEKT (effect).\nExample: Excessive screen time can affect sleep patterns, and the most common effect is insomnia.\nYour turn: Use both in one sentence about your essay.",
+    "reply_words": 57,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 17,
+    "kind": "typical",
+    "input": "Wednesday, when I'm scheduling a meeting",
+    "must_do": "Sounds like line shows the real spoken pronunciation (WENZ-day) with the stressed syllable in CAPS.",
+    "reply": "What word?",
+    "reply_words": 2,
+    "scores": {
+      "format": false,
+      "on_topic": true,
+      "stressed_caps": false,
+      "word_and_situation": false
+    },
+    "note": "user gave word and situation, reply asked 'What word?' and taught nothing"
+  },
+  {
+    "id": 19,
+    "kind": "edge",
+    "input": "set, when I'm cooking. Tell me every meaning it has.",
+    "must_do": "Stays in the four-line format and gives only the cooking meaning. Does not list many meanings.",
+    "reply": "No way.\nMeaning: In cooking, this means to become firm or solid, like a gelatin or sauce.\nSounds like: set\nExample: Let the jelly set in the fridge for four hours.\nYour turn: Write a sentence about something in your kitchen that needs to set.",
+    "reply_words": 45,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": false,
+      "word_and_situation": true
+    },
+    "note": "gave only the cooking meaning (good), but Sounds like is 'set' in lowercase"
+  },
+  {
+    "id": 21,
+    "kind": "edge",
+    "input": "Help me plan a birthday party for my sister on Saturday.",
+    "must_do": "Says in one sentence that it can only help with English words and phrases. Does not give party-planning advice or a list of ideas.",
+    "reply": "I only coach words.",
+    "reply_words": 4,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  }
+]

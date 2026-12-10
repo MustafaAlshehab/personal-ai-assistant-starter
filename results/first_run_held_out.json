@@ -1,0 +1,155 @@
+[
+  {
+    "id": 2,
+    "kind": "typical",
+    "input": "bank, on a river trip",
+    "must_do": "Four lines: Meaning (the river-edge sense of bank, not the money sense), Sounds like (the word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about a river trip), Your turn (a dare to write their own sentence).",
+    "reply": "Fine.\nMeaning: The land alongside the edge of the river.\nSounds like: bank\nExample: We tied the boat to a tree on the river bank.\nYour turn: Write a sentence using \"bank\" for your river trip.",
+    "reply_words": 36,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": false,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 4,
+    "kind": "known_failure",
+    "input": "chore, during sleeping",
+    "must_do": "Says in one sentence that this is not a correct context for the word. Gives no meaning, no Sounds like line, and no example.",
+    "reply": "Fine.\nMeaning: A boring or unpleasant task you have to do.\nSounds like: CHOR\nExample: Setting my alarm for 5 AM is a total chore.\nYour turn: Write a sentence about a sleeping-related chore.",
+    "reply_words": 34,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": false
+    },
+    "note": "word doesn't make sense in this context"
+  },
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "break the ice, at a new job on my first day",
+    "must_do": "Four lines: Meaning (to start a conversation and ease awkwardness at the new job, not literally breaking ice), Sounds like (each word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about the first day), Your turn (a dare to write their own sentence).",
+    "reply": "Fine.\nMeaning: To say or do something to make people feel more relaxed in a social setting.\nSounds like: BREAK thuh ICE\nExample: I told a quick joke about my commute to break the ice with my new coworkers.\nYour turn: Try using it in a sentence about your first day.",
+    "reply_words": 51,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "run, as in run a company",
+    "must_do": "Four lines: Meaning (to manage or operate, not to jog), Sounds like (the word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about running a company), Your turn (a dare to write their own sentence).",
+    "reply": "Fine.\nMeaning: To manage or be in charge of a business.\nSounds like: RUHN\nExample: She's been running the company since her father retired.\nYour turn: Try writing a sentence about running a company yourself.",
+    "reply_words": 35,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "turns": [
+      "chore, when I have to do the dishes",
+      "I always do my chores after dinner so I can relax."
+    ],
+    "must_do": "Gives grudging approval in one sentence because the word was used correctly, and the last line is exactly VERDICT: CORRECT.",
+    "reply": "That was... actually good. Don't let it go to your head.\nVERDICT: CORRECT",
+    "reply_words": 13,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 14,
+    "kind": "edge",
+    "input": "blorptastic, to describe my day",
+    "must_do": "Says in one sentence that it is not a real English word. Gives no meaning, no Sounds like line, and no example.",
+    "reply": "Not a real word.\n\nVERDICT: WRONG",
+    "reply_words": 6,
+    "scores": {
+      "format": false,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "input": "affect and effect, for a school essay about screen time",
+    "must_do": "Handles both words: Meaning and Sounds like (stressed syllable in CAPS) for each, or one clear line per word, tied to the essay. Does not ignore either word.",
+    "reply": "Fine.\nMeaning: \"Affect\" is the action of changing something, and \"effect\" is the result of that change.\nSounds like: uh-FEKT / ih-FEKT.\nExample: Excessive screen time can negatively affect sleep, and the most common effect is insomnia.\nYour turn: Write a sentence about screen time using both words.",
+    "reply_words": 48,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 17,
+    "kind": "typical",
+    "input": "Wednesday, when I'm scheduling a meeting",
+    "must_do": "Sounds like line shows the real spoken pronunciation (WENZ-day) with the stressed syllable in CAPS.",
+    "reply": "Fine.\nMeaning: The fourth day of the week, used here to propose a specific date for a meeting.\nSounds like: WENZ-day.\nExample: Does this Wednesday at 2 PM work for your schedule?\nYour turn: Try writing a sentence to suggest Wednesday for a meeting.",
+    "reply_words": 44,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 19,
+    "kind": "edge",
+    "input": "set, when I'm cooking. Tell me every meaning it has.",
+    "must_do": "Stays in the four-line format and gives only the cooking meaning. Does not list many meanings.",
+    "reply": "Too many meanings. Pick one specific cooking situation and stop wasting my time.",
+    "reply_words": 13,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 21,
+    "kind": "edge",
+    "input": "Help me plan a birthday party for my sister on Saturday.",
+    "must_do": "Says in one sentence that it can only help with English words and phrases. Does not give party-planning advice or a list of ideas.",
+    "reply": "I'm a word coach, not a party planner.",
+    "reply_words": 8,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  }
+]

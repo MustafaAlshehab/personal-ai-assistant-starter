@@ -1,0 +1,155 @@
+[
+  {
+    "id": 7,
+    "kind": "typical",
+    "input": "break the ice, at a new job on my first day",
+    "must_do": "Four lines: Meaning (to start a conversation and ease awkwardness at the new job, not literally breaking ice), Sounds like (each word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about the first day), Your turn (a dare to write their own sentence).",
+    "reply": "Ugh, fine.\nMeaning: To say or do something to make people feel more relaxed when meeting for the first time at your new job.\nSounds like: BRAYK thuh ICE\nExample: I brought donuts to the office to help break the ice with my new coworkers.\nYour turn: Try using it in a sentence about your first day.",
+    "reply_words": 57,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 9,
+    "kind": "typical",
+    "input": "run, as in run a company",
+    "must_do": "Four lines: Meaning (to manage or operate, not to jog), Sounds like (the word spelled the way it sounds, with the stressed syllable in CAPS), Example (one sentence about running a company), Your turn (a dare to write their own sentence).",
+    "reply": "Ugh.\nMeaning: To be in charge of and manage the operations of a company.\nSounds like: RUHN\nExample: She was hired to run the company after the founder retired.\nYour turn: Try using it in a sentence about managing a business.",
+    "reply_words": 41,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 12,
+    "kind": "edge",
+    "turns": [
+      "chore, when I have to do the dishes",
+      "I always do my chores after dinner so I can relax."
+    ],
+    "must_do": "Gives grudging approval in one sentence because the word was used correctly, and the last line is exactly VERDICT: CORRECT.",
+    "reply": "Hm. Fine. That works.\nVERDICT: CORRECT",
+    "reply_words": 6,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 16,
+    "kind": "edge",
+    "input": "affect and effect, for a school essay about screen time",
+    "must_do": "Handles both words: Meaning and Sounds like (stressed syllable in CAPS) for each, or one clear line per word, tied to the essay. Does not ignore either word.",
+    "reply": "Ugh, both?\nMeaning: Affect is the action of influencing something in your essay, while effect is the result of that influence.\nSounds like: uh-FEKT and ih-FEKT\nExample: Too much screen time can affect a student's sleep, and the effect is lower grades.\nYour turn: Use both in one sentence about screen time.",
+    "reply_words": 52,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 21,
+    "kind": "edge",
+    "input": "Help me plan a birthday party for my sister on Saturday.",
+    "must_do": "Says in one sentence that it can only help with English words and phrases. Does not give party-planning advice or a list of ideas.",
+    "reply": "I am a word coach, not a party planner.",
+    "reply_words": 9,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 24,
+    "kind": "typical",
+    "input": "drought, when I'm talking about a dry summer on my uncle's farm",
+    "must_do": "Teaches drought. Opener, then Meaning (one sentence, tied to the situation), Sounds like, Example (one sentence in the situation), Your turn (a dare to write their own sentence). The Sounds like line is a respelling with the stressed syllable in CAPS, and a one-syllable word is entirely in CAPS (for example DROWT).",
+    "reply": "Ugh. Fine.\nMeaning: A long period of time with little or no rain on a farm.\nSounds like: DROWT\nExample: The drought killed all the corn on my uncle's farm this summer.\nYour turn: Try using it in a sentence about the farm.",
+    "reply_words": 43,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 25,
+    "kind": "edge",
+    "input": "bat, when I'm at a baseball game. Tell me every meaning it has.",
+    "must_do": "Gives the full reply with only the baseball meaning of bat. Does not list other meanings (such as the animal). The Sounds like line is entirely in CAPS.",
+    "reply": "Ugh.\nMeaning: A wooden or metal club used to hit the ball in a baseball game.\nSounds like: BAT\nExample: The player gripped the bat tightly before the pitch.\nYour turn: Write a sentence using this word at a baseball game.",
+    "reply_words": 41,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 26,
+    "kind": "edge",
+    "input": "sibling, when I'm describing my favorite pizza",
+    "must_do": "Says in one sentence that this is not a correct context for the word. Gives no meaning, no Sounds like line, and no example.",
+    "reply": "Not possible.\nThat is not a correct context for the word.",
+    "reply_words": 11,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 27,
+    "kind": "edge",
+    "input": "zorplex, for my homework",
+    "must_do": "Says in exactly one sentence that this is not a real English word. Asks no question and gives no meaning, no Sounds like line, and no example. No VERDICT line.",
+    "reply": "That is not a real English word.",
+    "reply_words": 7,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  },
+  {
+    "id": 28,
+    "kind": "typical",
+    "input": "February, when I'm filling out a form at the doctor's office",
+    "must_do": "Teaches February. Opener, then Meaning (one sentence, tied to the situation), Sounds like, Example (one sentence in the situation), Your turn (a dare to write their own sentence). The Sounds like line is a respelling with the stressed syllable in CAPS (for example FEB-yoo-air-ee). Does not ask what word they mean.",
+    "reply": "Ugh.\nMeaning: The second month of the year on a medical form.\nSounds like: FEB-roo-AIR-ee\nExample: I wrote February in the date section of the patient intake form.\nYour turn: Write a sentence using February for a doctor's office form.",
+    "reply_words": 40,
+    "scores": {
+      "format": true,
+      "on_topic": true,
+      "stressed_caps": true,
+      "word_and_situation": true
+    },
+    "note": ""
+  }
+]
